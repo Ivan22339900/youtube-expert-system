@@ -1,0 +1,840 @@
+{
+  "ui": {
+    "title": "What to watch on YouTube - expert system",
+    "question_n": "Question {n}",
+    "pick_one": "Pick one answer.",
+    "pick_many": "You can pick several answers.",
+    "need_choice": "Please pick at least one answer.",
+    "next": "Next",
+    "back": "Back",
+    "restart": "Start over",
+    "results_title": "Recommended channels",
+    "your_answers": "Your answers",
+    "open_youtube": "Search on YouTube",
+    "no_results": "No recommendation for these answers.",
+    "section": "Section",
+    "language": "Language",
+    "lang_pl": "Polski",
+    "lang_en": "English",
+    "arrow": "->"
+  },
+  "sections": {
+    "start": "Start",
+    "vlogger": "Vloggers",
+    "someone-else": "Someone else",
+    "musician": "Musicians"
+  },
+  "questions": {
+    "content-type": {
+      "text": "What do you want to watch? (pick all that apply)",
+      "options": {
+        "vlogger": "A vlogger",
+        "someone-else": "Someone else",
+        "musician": "A musician"
+      }
+    },
+    "collab-or-single": {
+      "text": "Do you want a collab or single channel?",
+      "options": {
+        "collab": "Collab",
+        "single": "Single channel"
+      }
+    },
+    "video-age": {
+      "text": "Do you want to watch new videos or two year old videos?",
+      "options": {
+        "new": "New",
+        "old": "Two year old"
+      }
+    },
+    "relationships-feel": {
+      "text": "People in relationships make you...",
+      "options": {
+        "sick": "Sick",
+        "happy": "Happy"
+      }
+    },
+    "doctor-who": {
+      "text": "Are you obsessed with Doctor Who?",
+      "options": {
+        "absolutely": "Absolutely",
+        "whats-that": "What's that?"
+      }
+    },
+    "people-count": {
+      "text": "How many people do you want to watch?",
+      "options": {
+        "five": "Five",
+        "two": "Two"
+      }
+    },
+    "short-or-tall": {
+      "text": "Do you want to watch short or tall people?",
+      "options": {
+        "short": "Short",
+        "tall": "Tall"
+      }
+    },
+    "girls-or-boys-tall": {
+      "text": "Girls or boys?",
+      "options": {
+        "girls": "Girls",
+        "boys": "Boys"
+      }
+    },
+    "accent": {
+      "text": "What kind of accent do you like?",
+      "options": {
+        "british": "British",
+        "american": "American",
+        "something-else": "Something else"
+      }
+    },
+    "david-tennant": {
+      "text": "Do you find David Tennant attractive?",
+      "options": {
+        "duh": "Duh",
+        "no": "No"
+      }
+    },
+    "boys-instrument": {
+      "text": "Well then, are boys who play an instrument hot?",
+      "options": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "hate-twilight": {
+      "text": "Do you hate Twilight?",
+      "options": {
+        "yes": "Yes",
+        "no": "No",
+        "dont-care": "Don't care"
+      }
+    },
+    "scripted-or-spontaneous": {
+      "text": "Do you prefer scripted or spontaneous videos?",
+      "options": {
+        "spontaneous": "Spontaneous",
+        "scripted": "Scripted"
+      }
+    },
+    "canada-cool": {
+      "text": "Canada's cool, right?",
+      "options": {
+        "yeah": "Yeah!",
+        "canada-sucks": "Canada sucks"
+      }
+    },
+    "funnier": {
+      "text": "Which is funnier?",
+      "options": {
+        "chicken-jokes": "Jokes about chickens",
+        "self-deprecating": "Self-deprecating humor"
+      }
+    },
+    "sings": {
+      "text": "Someone who sometimes sings or never sings?",
+      "options": {
+        "sometimes": "Sometimes sings",
+        "never": "Never sings"
+      }
+    },
+    "rapping": {
+      "text": "Do you like rapping?",
+      "options": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "breakfast-songs": {
+      "text": "Do you only like songs about breakfast?",
+      "options": {
+        "of-course": "Of course",
+        "um-no": "Um, no"
+      }
+    },
+    "charts-graphs": {
+      "text": "Do you really like charts and graphs?",
+      "options": {
+        "yes": "Yes!",
+        "not-really": "Not really"
+      }
+    },
+    "all-caps": {
+      "text": "Do you love ALL CAPS?",
+      "options": {
+        "yes": "Yes",
+        "not-my-style": "Not my style"
+      }
+    },
+    "girls-or-boys-rule": {
+      "text": "Do girls or boys rule?",
+      "options": {
+        "girls": "Girls!",
+        "boys": "Boys!"
+      }
+    },
+    "insist-fiveawesomegirl": {
+      "text": "Do you insist on watching a FiveAwesomeGirl?",
+      "options": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "happy-people": {
+      "text": "Do you like really, really happy people?",
+      "options": {
+        "happy": "=D",
+        "sad": "=("
+      }
+    },
+    "talk-speed": {
+      "text": "When not singing, you want your vlogger to...",
+      "options": {
+        "fast": "Talk fast",
+        "slow": "Talk slow"
+      }
+    },
+    "review-topic": {
+      "text": "You prefer your vlogger to review... (pick all that apply)",
+      "options": {
+        "technology": "Technology",
+        "books": "Books"
+      }
+    },
+    "daily-videos": {
+      "text": "Do you want daily videos?",
+      "options": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "need-advice": {
+      "text": "Do you need advice?",
+      "options": {
+        "yes": "Yes, please",
+        "no": "No"
+      }
+    },
+    "different-versions": {
+      "text": "Do you like seeing people play different versions of themselves?",
+      "options": {
+        "yes": "Yes",
+        "no": "No, that's weird"
+      }
+    },
+    "subscribers": {
+      "text": "How many subscribers do you prefer they have?",
+      "options": {
+        "more": "More than 100,000",
+        "less": "Less than 100,000"
+      }
+    },
+    "watch-someone": {
+      "text": "Do you want to watch someone who... (pick all that apply)",
+      "options": {
+        "world-issues": "Talks about world issues",
+        "make-up": "Puts on make-up",
+        "rant-adorable": "Rants and is adorable"
+      }
+    },
+    "typography": {
+      "text": "Typography is cool.",
+      "options": {
+        "agreed": "Agreed.",
+        "whats-typography": "What's typography?"
+      }
+    },
+    "only-fiveawesomes": {
+      "text": "Do you only watch FiveAwesomes?",
+      "options": {
+        "yes": "Yes",
+        "who-are-they": "Who are they?"
+      }
+    },
+    "girls-or-boys-fiveawesomes": {
+      "text": "Girls or boys?",
+      "options": {
+        "girls": "Girls",
+        "boys": "Boys"
+      }
+    },
+    "else-watch": {
+      "text": "Which do you want to watch? (pick all that apply)",
+      "options": {
+        "web-series": "Web series",
+        "weekly-show": "Weekly show",
+        "something-else": "Something else"
+      }
+    },
+    "fantasy": {
+      "text": "Which fantasy is cooler?",
+      "options": {
+        "harry-potter": "Harry Potter",
+        "world-of-warcraft": "World of Warcraft"
+      }
+    },
+    "more-interesting": {
+      "text": "Which do you find more interesting?",
+      "options": {
+        "celebrity-gossip": "Celebrity gossip",
+        "viral-videos": "Viral videos"
+      }
+    },
+    "dominos": {
+      "text": "Dominos are awesome.",
+      "options": {
+        "agree": "True",
+        "disagree": "False"
+      }
+    },
+    "destroy": {
+      "text": "Do you like seeing things get destroyed?",
+      "options": {
+        "absolutely": "Absolutely",
+        "not-really": "Not really"
+      }
+    },
+    "blender-or-microwave": {
+      "text": "In the blender or microwave?",
+      "options": {
+        "blender": "Blender",
+        "microwave": "Microwave"
+      }
+    },
+    "special-effects": {
+      "text": "How about special effects?",
+      "options": {
+        "bring-it-on": "Bring it on",
+        "no-thanks": "No thanks"
+      }
+    },
+    "would-rather-be": {
+      "text": "Would you rather they be... (pick all that apply)",
+      "options": {
+        "explosive": "Explosive",
+        "art-based": "Art based",
+        "music-based": "Music based"
+      }
+    },
+    "skit": {
+      "text": "Do you want to watch a skit?",
+      "options": {
+        "sure": "Sure",
+        "no": "No"
+      }
+    },
+    "offended-skit": {
+      "text": "Are you easily offended?",
+      "options": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "asian-or-white": {
+      "text": "Would you rather watch Asian boys or white boys?",
+      "options": {
+        "asian": "Asian",
+        "white": "White"
+      }
+    },
+    "play-game": {
+      "text": "Want to play a game?",
+      "options": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "statistics": {
+      "text": "Do you like statistics?",
+      "options": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "public-pranks": {
+      "text": "How about public pranks?",
+      "options": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "help-charity": {
+      "text": "Want to help charity?",
+      "options": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "wizard-or-muggle": {
+      "text": "Wizard rocker or Muggle musician?",
+      "options": {
+        "wizard": "Wizard",
+        "muggle": "Muggle"
+      }
+    },
+    "wizard-rock-is": {
+      "text": "Wizard rock is...",
+      "options": {
+        "kind-of-weird": "Kind of weird",
+        "awesome": "Awesome"
+      }
+    },
+    "live-only": {
+      "text": "Do you only want live performances?",
+      "options": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "too-cheap": {
+      "text": "Are you too cheap to buy Ministry of Magic CDs?",
+      "options": {
+        "weasley": "I'm a Weasley!",
+        "malfoy": "As a Malfoy, I guess not"
+      }
+    },
+    "whomping-willow": {
+      "text": "The Whomping Willow is awesome.",
+      "options": {
+        "disagree": "False",
+        "agree": "True"
+      }
+    },
+    "must-exist": {
+      "text": "Is it necessary that they actually exist?",
+      "options": {
+        "no": "No",
+        "yes": "Yes"
+      }
+    },
+    "lost-best": {
+      "text": "Is Lost the best show ever?",
+      "options": {
+        "absolutely": "Absolutely",
+        "not-at-all": "Not at all"
+      }
+    },
+    "couples-music": {
+      "text": "Do you like it when couples make music?",
+      "options": {
+        "yes": "Yes!",
+        "blech": "Blech"
+      }
+    },
+    "electronica": {
+      "text": "Do you like electronica?",
+      "options": {
+        "yes": "Yes!",
+        "no": "No"
+      }
+    },
+    "offended-music": {
+      "text": "Are you easily offended?",
+      "options": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "ukuleles": {
+      "text": "Do you really like ukuleles?",
+      "options": {
+        "heck-yes": "Heck yes!",
+        "not-really": "Not really"
+      }
+    },
+    "nerdy-or-normal": {
+      "text": "Do you prefer really nerdy or normal songs?",
+      "options": {
+        "nerdy": "Nerdy",
+        "normal": "Normal"
+      }
+    },
+    "mellow-or-rock": {
+      "text": "Do you want to mellow out or rock out?",
+      "options": {
+        "mellow": "Mellow out",
+        "rock": "Rock out"
+      }
+    },
+    "normal-or-strange": {
+      "text": "Relatively normal or strange lyrics?",
+      "options": {
+        "normal": "Relatively normal",
+        "strange": "Strange"
+      }
+    },
+    "piano-or-guitar": {
+      "text": "Piano rock or guitar rock?",
+      "options": {
+        "piano": "Piano rock",
+        "guitar": "Guitar rock"
+      }
+    },
+    "miley-or-randomness": {
+      "text": "Which is better - Miley Cyrus or randomness?",
+      "options": {
+        "miley": "Miley Cyrus",
+        "randomness": "Randomness"
+      }
+    }
+  },
+  "channels": {
+    "fiveawesomeguys": {
+      "name": "FiveAwesomeGuys",
+      "note": "",
+      "search": true
+    },
+    "vloglovers": {
+      "name": "VlogLovers",
+      "note": "",
+      "search": true
+    },
+    "tardistacular": {
+      "name": "Tardistacular",
+      "note": "",
+      "search": true
+    },
+    "fiveawesomegirls": {
+      "name": "FiveAwesomeGirls",
+      "note": "",
+      "search": true
+    },
+    "shortsisters756": {
+      "name": "ShortSisters756",
+      "note": "",
+      "search": true
+    },
+    "sistersalad": {
+      "name": "SisterSalad",
+      "note": "",
+      "search": true
+    },
+    "vlogbrothers": {
+      "name": "vlogbrothers",
+      "note": "",
+      "search": true
+    },
+    "littleradge": {
+      "name": "LittleRadge",
+      "note": "",
+      "search": true
+    },
+    "nerimon": {
+      "name": "Nerimon",
+      "note": "",
+      "search": true
+    },
+    "charlieissocoollike": {
+      "name": "charlieissocoollike",
+      "note": "",
+      "search": true
+    },
+    "missxrojas": {
+      "name": "MissXRojas",
+      "note": "",
+      "search": true
+    },
+    "electricfaeriedust": {
+      "name": "ElectricFaerieDust",
+      "note": "",
+      "search": true
+    },
+    "gunarolla": {
+      "name": "Gunarolla",
+      "note": "",
+      "search": true
+    },
+    "robofillet": {
+      "name": "Robofillet",
+      "note": "",
+      "search": true
+    },
+    "communitychannel": {
+      "name": "CommunityChannel",
+      "note": "",
+      "search": true
+    },
+    "hayleyghoover": {
+      "name": "HayleyGHoover",
+      "note": "",
+      "search": true
+    },
+    "wheezywaiter": {
+      "name": "WheezyWaiter",
+      "note": "",
+      "search": true
+    },
+    "mickeleh": {
+      "name": "Mickeleh",
+      "note": "",
+      "search": true
+    },
+    "italktosnakes": {
+      "name": "ItalkToSnakes",
+      "note": "",
+      "search": true
+    },
+    "lukeconard": {
+      "name": "LukeConard",
+      "note": "",
+      "search": true
+    },
+    "devilishlypure": {
+      "name": "DevilishlyPure",
+      "note": "",
+      "search": true
+    },
+    "hopeonatenspeed": {
+      "name": "HopeOnATenSpeed",
+      "note": "",
+      "search": true
+    },
+    "fizzylimon": {
+      "name": "FizzyLimon",
+      "note": "",
+      "search": true
+    },
+    "ijustine": {
+      "name": "iJustine",
+      "note": "",
+      "search": true
+    },
+    "bandgeek8408": {
+      "name": "BandGeek8408",
+      "note": "",
+      "search": true
+    },
+    "breakingnyc": {
+      "name": "BreakingNYC",
+      "note": "",
+      "search": true
+    },
+    "peron75": {
+      "name": "Peron75",
+      "note": "",
+      "search": true
+    },
+    "elmify": {
+      "name": "Elmify",
+      "note": "",
+      "search": true
+    },
+    "pogobat": {
+      "name": "Pogobat",
+      "note": "",
+      "search": true
+    },
+    "michellephan": {
+      "name": "MichellePhan",
+      "note": "",
+      "search": true
+    },
+    "meekakitty": {
+      "name": "MeekaKitty",
+      "note": "",
+      "search": true
+    },
+    "xperpetualmotion": {
+      "name": "XPerpetualMotion",
+      "note": "",
+      "search": true
+    },
+    "owlssayhooot": {
+      "name": "OwlsSayHooot",
+      "note": "",
+      "search": true
+    },
+    "alanvlogs": {
+      "name": "AlanVlogs",
+      "note": "",
+      "search": true
+    },
+    "scarheadshow": {
+      "name": "ScarHeadShow",
+      "note": "",
+      "search": true
+    },
+    "watchtheguild": {
+      "name": "WatchTheGuild",
+      "note": "",
+      "search": true
+    },
+    "whatthebuckshow": {
+      "name": "WhatTheBuckShow",
+      "note": "",
+      "search": true
+    },
+    "raywilliamjohnson": {
+      "name": "RayWilliamJohnson",
+      "note": "",
+      "search": true
+    },
+    "flippycat": {
+      "name": "FlippyCat",
+      "note": "",
+      "search": true
+    },
+    "blendtec": {
+      "name": "Blendtec",
+      "note": "",
+      "search": true
+    },
+    "jpizzle1122": {
+      "name": "jpizzle1122",
+      "note": "",
+      "search": true
+    },
+    "freddiew": {
+      "name": "freddiew",
+      "note": "",
+      "search": true
+    },
+    "kickthepj": {
+      "name": "KickThePJ",
+      "note": "",
+      "search": true
+    },
+    "mysteryguitarman": {
+      "name": "MysteryGuitarMan",
+      "note": "",
+      "search": true
+    },
+    "shanedawsontv": {
+      "name": "ShaneDawsonTV",
+      "note": "",
+      "search": true
+    },
+    "nigahiga": {
+      "name": "nigahiga",
+      "note": "",
+      "search": true
+    },
+    "smosh": {
+      "name": "Smosh",
+      "note": "",
+      "search": true
+    },
+    "truthorfail": {
+      "name": "TruthOrFail",
+      "note": "",
+      "search": true
+    },
+    "thewillofdc": {
+      "name": "TheWillOfDC",
+      "note": "",
+      "search": true
+    },
+    "improveeverywhere": {
+      "name": "ImproveEverywhere",
+      "note": "",
+      "search": true
+    },
+    "unculturedproject": {
+      "name": "UnculturedProject",
+      "note": "",
+      "search": true
+    },
+    "feltbeats": {
+      "name": "Feltbeats",
+      "note": "",
+      "search": true
+    },
+    "karenswrockvideos": {
+      "name": "karenswrockvideos",
+      "note": "",
+      "search": true
+    },
+    "ministryofmagicmusic": {
+      "name": "MinistryOfMagicMusic",
+      "note": "",
+      "search": true
+    },
+    "butterbeerwrocks": {
+      "name": "ButterbeerWrocks",
+      "note": "",
+      "search": true
+    },
+    "thewhompingwillows": {
+      "name": "TheWhompingWillows",
+      "note": "",
+      "search": true
+    },
+    "paigerailstone": {
+      "name": "PaigeRailstone",
+      "note": "",
+      "search": true
+    },
+    "theoceanicsixmusic": {
+      "name": "TheOceanicSixMusic",
+      "note": "",
+      "search": true
+    },
+    "allcapsmusic": {
+      "name": "AllCapsMusic",
+      "note": "",
+      "search": true
+    },
+    "pomplamoosemusic": {
+      "name": "Pomplamoosemusic",
+      "note": "",
+      "search": true
+    },
+    "boburnham": {
+      "name": "BoBurnham",
+      "note": "",
+      "search": true
+    },
+    "sweetafton23": {
+      "name": "SweetAfton23",
+      "note": "",
+      "search": true
+    },
+    "jaaaaaaa": {
+      "name": "JAAAAAAA",
+      "note": "",
+      "search": true
+    },
+    "songsfrompaul": {
+      "name": "SongsFromPaul",
+      "note": "",
+      "search": true
+    },
+    "mikelombardomusic": {
+      "name": "MikeLombardoMusic",
+      "note": "",
+      "search": true
+    },
+    "doctornoise": {
+      "name": "DoctorNoise",
+      "note": "",
+      "search": true
+    },
+    "davedays": {
+      "name": "DaveDays",
+      "note": "",
+      "search": true
+    },
+    "rhettandlink": {
+      "name": "RhettAndLink",
+      "note": "",
+      "search": true
+    },
+    "get-out-of-my-flowchart": {
+      "name": "Get out of my flowchart!",
+      "note": "You don't hate Twilight? No recommendation for you.",
+      "search": false
+    },
+    "thatzak": {
+      "name": "ThatZak",
+      "note": "You sure are picky. Try ThatZak - everyone likes him.",
+      "search": true
+    },
+    "fred": {
+      "name": "Fred",
+      "note": "Decepticon, your punishment is Fred.",
+      "search": true
+    }
+  }
+}
