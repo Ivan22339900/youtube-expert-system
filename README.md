@@ -8,7 +8,7 @@ działów – *vlogger*, *someone else* i *musician* (64 pytania, 71 możliwych 
 
 
 - Ivan Shkurdziuk — nr indeksu 159789
-- Jan Grzyb — nr indeksu (do uzupełnienia)
+- Jan Grzyb — nr indeksu 164117
 
 ## Wersje użytych narzędzi
 
