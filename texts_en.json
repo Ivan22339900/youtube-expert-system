@@ -10,10 +10,8 @@
     "restart": "Start over",
     "results_title": "Recommended channels",
     "your_answers": "Your answers",
-    "open_youtube": "Search on YouTube",
     "no_results": "No recommendation for these answers.",
     "section": "Section",
-    "language": "Language",
     "lang_pl": "Polski",
     "lang_en": "English",
     "arrow": "->"
@@ -21,15 +19,13 @@
   "sections": {
     "start": "Start",
     "vlogger": "Vloggers",
-    "someone-else": "Someone else",
     "musician": "Musicians"
   },
   "questions": {
     "content-type": {
-      "text": "What do you want to watch? (pick all that apply)",
+      "text": "What do you want to watch?",
       "options": {
         "vlogger": "A vlogger",
-        "someone-else": "Someone else",
         "musician": "A musician"
       }
     },
@@ -260,113 +256,6 @@
         "boys": "Boys"
       }
     },
-    "else-watch": {
-      "text": "Which do you want to watch? (pick all that apply)",
-      "options": {
-        "web-series": "Web series",
-        "weekly-show": "Weekly show",
-        "something-else": "Something else"
-      }
-    },
-    "fantasy": {
-      "text": "Which fantasy is cooler?",
-      "options": {
-        "harry-potter": "Harry Potter",
-        "world-of-warcraft": "World of Warcraft"
-      }
-    },
-    "more-interesting": {
-      "text": "Which do you find more interesting?",
-      "options": {
-        "celebrity-gossip": "Celebrity gossip",
-        "viral-videos": "Viral videos"
-      }
-    },
-    "dominos": {
-      "text": "Dominos are awesome.",
-      "options": {
-        "agree": "True",
-        "disagree": "False"
-      }
-    },
-    "destroy": {
-      "text": "Do you like seeing things get destroyed?",
-      "options": {
-        "absolutely": "Absolutely",
-        "not-really": "Not really"
-      }
-    },
-    "blender-or-microwave": {
-      "text": "In the blender or microwave?",
-      "options": {
-        "blender": "Blender",
-        "microwave": "Microwave"
-      }
-    },
-    "special-effects": {
-      "text": "How about special effects?",
-      "options": {
-        "bring-it-on": "Bring it on",
-        "no-thanks": "No thanks"
-      }
-    },
-    "would-rather-be": {
-      "text": "Would you rather they be... (pick all that apply)",
-      "options": {
-        "explosive": "Explosive",
-        "art-based": "Art based",
-        "music-based": "Music based"
-      }
-    },
-    "skit": {
-      "text": "Do you want to watch a skit?",
-      "options": {
-        "sure": "Sure",
-        "no": "No"
-      }
-    },
-    "offended-skit": {
-      "text": "Are you easily offended?",
-      "options": {
-        "yes": "Yes",
-        "no": "No"
-      }
-    },
-    "asian-or-white": {
-      "text": "Would you rather watch Asian boys or white boys?",
-      "options": {
-        "asian": "Asian",
-        "white": "White"
-      }
-    },
-    "play-game": {
-      "text": "Want to play a game?",
-      "options": {
-        "yes": "Yes",
-        "no": "No"
-      }
-    },
-    "statistics": {
-      "text": "Do you like statistics?",
-      "options": {
-        "yes": "Yes",
-        "no": "No"
-      }
-    },
-    "public-pranks": {
-      "text": "How about public pranks?",
-      "options": {
-        "yes": "Yes",
-        "no": "No"
-      }
-    },
-    "help-charity": {
-      "text": "Want to help charity?",
-      "options": {
-        "yes": "Yes",
-        "no": "No"
-      }
-    },
     "wizard-or-muggle": {
       "text": "Wizard rocker or Muggle musician?",
       "options": {
@@ -483,358 +372,215 @@
   "channels": {
     "fiveawesomeguys": {
       "name": "FiveAwesomeGuys",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "vloglovers": {
       "name": "VlogLovers",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "tardistacular": {
       "name": "Tardistacular",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "fiveawesomegirls": {
       "name": "FiveAwesomeGirls",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "shortsisters756": {
       "name": "ShortSisters756",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "sistersalad": {
       "name": "SisterSalad",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "vlogbrothers": {
       "name": "vlogbrothers",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "littleradge": {
       "name": "LittleRadge",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "nerimon": {
       "name": "Nerimon",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "charlieissocoollike": {
       "name": "charlieissocoollike",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "missxrojas": {
       "name": "MissXRojas",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "electricfaeriedust": {
       "name": "ElectricFaerieDust",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "gunarolla": {
       "name": "Gunarolla",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "robofillet": {
       "name": "Robofillet",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "communitychannel": {
       "name": "CommunityChannel",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "hayleyghoover": {
       "name": "HayleyGHoover",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "wheezywaiter": {
       "name": "WheezyWaiter",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "mickeleh": {
       "name": "Mickeleh",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "italktosnakes": {
       "name": "ItalkToSnakes",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "lukeconard": {
       "name": "LukeConard",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "devilishlypure": {
       "name": "DevilishlyPure",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "hopeonatenspeed": {
       "name": "HopeOnATenSpeed",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "fizzylimon": {
       "name": "FizzyLimon",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "ijustine": {
       "name": "iJustine",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "bandgeek8408": {
       "name": "BandGeek8408",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "breakingnyc": {
       "name": "BreakingNYC",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "peron75": {
       "name": "Peron75",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "elmify": {
       "name": "Elmify",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "pogobat": {
       "name": "Pogobat",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "michellephan": {
       "name": "MichellePhan",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "meekakitty": {
       "name": "MeekaKitty",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "xperpetualmotion": {
       "name": "XPerpetualMotion",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "owlssayhooot": {
       "name": "OwlsSayHooot",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "alanvlogs": {
       "name": "AlanVlogs",
-      "note": "",
-      "search": true
-    },
-    "scarheadshow": {
-      "name": "ScarHeadShow",
-      "note": "",
-      "search": true
-    },
-    "watchtheguild": {
-      "name": "WatchTheGuild",
-      "note": "",
-      "search": true
-    },
-    "whatthebuckshow": {
-      "name": "WhatTheBuckShow",
-      "note": "",
-      "search": true
-    },
-    "raywilliamjohnson": {
-      "name": "RayWilliamJohnson",
-      "note": "",
-      "search": true
-    },
-    "flippycat": {
-      "name": "FlippyCat",
-      "note": "",
-      "search": true
-    },
-    "blendtec": {
-      "name": "Blendtec",
-      "note": "",
-      "search": true
-    },
-    "jpizzle1122": {
-      "name": "jpizzle1122",
-      "note": "",
-      "search": true
-    },
-    "freddiew": {
-      "name": "freddiew",
-      "note": "",
-      "search": true
-    },
-    "kickthepj": {
-      "name": "KickThePJ",
-      "note": "",
-      "search": true
-    },
-    "mysteryguitarman": {
-      "name": "MysteryGuitarMan",
-      "note": "",
-      "search": true
-    },
-    "shanedawsontv": {
-      "name": "ShaneDawsonTV",
-      "note": "",
-      "search": true
-    },
-    "nigahiga": {
-      "name": "nigahiga",
-      "note": "",
-      "search": true
-    },
-    "smosh": {
-      "name": "Smosh",
-      "note": "",
-      "search": true
-    },
-    "truthorfail": {
-      "name": "TruthOrFail",
-      "note": "",
-      "search": true
-    },
-    "thewillofdc": {
-      "name": "TheWillOfDC",
-      "note": "",
-      "search": true
-    },
-    "improveeverywhere": {
-      "name": "ImproveEverywhere",
-      "note": "",
-      "search": true
-    },
-    "unculturedproject": {
-      "name": "UnculturedProject",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "feltbeats": {
       "name": "Feltbeats",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "karenswrockvideos": {
       "name": "karenswrockvideos",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "ministryofmagicmusic": {
       "name": "MinistryOfMagicMusic",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "butterbeerwrocks": {
       "name": "ButterbeerWrocks",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "thewhompingwillows": {
       "name": "TheWhompingWillows",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "paigerailstone": {
       "name": "PaigeRailstone",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "theoceanicsixmusic": {
       "name": "TheOceanicSixMusic",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "allcapsmusic": {
       "name": "AllCapsMusic",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "pomplamoosemusic": {
       "name": "Pomplamoosemusic",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "boburnham": {
       "name": "BoBurnham",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "sweetafton23": {
       "name": "SweetAfton23",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "jaaaaaaa": {
       "name": "JAAAAAAA",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "songsfrompaul": {
       "name": "SongsFromPaul",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "mikelombardomusic": {
       "name": "MikeLombardoMusic",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "doctornoise": {
       "name": "DoctorNoise",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "davedays": {
       "name": "DaveDays",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "rhettandlink": {
       "name": "RhettAndLink",
-      "note": "",
-      "search": true
+      "note": ""
     },
     "get-out-of-my-flowchart": {
       "name": "Get out of my flowchart!",
-      "note": "You don't hate Twilight? No recommendation for you.",
-      "search": false
+      "note": "You don't hate Twilight? No recommendation for you."
     },
     "thatzak": {
       "name": "ThatZak",
-      "note": "You sure are picky. Try ThatZak - everyone likes him.",
-      "search": true
-    },
-    "fred": {
-      "name": "Fred",
-      "note": "Decepticon, your punishment is Fred.",
-      "search": true
+      "note": "You sure are picky. Try ThatZak - everyone likes him."
     }
   }
 }

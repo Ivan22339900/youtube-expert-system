@@ -25,7 +25,7 @@
    (slot value (type SYMBOL)))
 
 ;;; Prosba do GUI o zadanie pytania
-;;;   section - dzial schematu (start / vlogger / someone-else / musician)
+;;;   section - dzial schematu (start / vlogger / musician)
 ;;;   choice  - single (jedna odpowiedz) albo multiple (wiele odpowiedzi)
 ;;;   after, via - pytanie i odpowiedz, z ktorych wynika to pytanie
 (deftemplate question
@@ -46,11 +46,11 @@
 (defrule ask-content-type
    (not (answer (question content-type)))
    =>
-   (assert (question (id content-type) (section start) (choice multiple))))
+   (assert (question (id content-type) (section start) (choice single))))
 ;;; ---------------------------------------------------------------------
 ;;; START
 ;;; ---------------------------------------------------------------------
-;; content-type: What do you want to watch? (pick all that apply)
+;; content-type: What do you want to watch?
 (defrule ask-collab-or-single
    (answer (question content-type) (value vlogger))
    (not (answer (question collab-or-single)))
@@ -58,12 +58,7 @@
    (assert (question (id collab-or-single) (section vlogger) (choice single)
                      (after content-type) (via vlogger))))
 
-(defrule ask-else-watch
-   (answer (question content-type) (value someone-else))
-   (not (answer (question else-watch)))
-   =>
-   (assert (question (id else-watch) (section someone-else) (choice multiple)
-                     (after content-type) (via someone-else))))
+
 
 (defrule ask-wizard-or-muggle
    (answer (question content-type) (value musician))
@@ -503,212 +498,6 @@
    (answer (question girls-or-boys-fiveawesomes) (value boys))
    =>
    (assert (recommendation (channel alanvlogs) (section vlogger))))
-
-;;; ---------------------------------------------------------------------
-;;; GALAZ: SOMEONE ELSE
-;;; ---------------------------------------------------------------------
-;; else-watch: Which do you want to watch? (pick all that apply)
-(defrule ask-fantasy
-   (answer (question else-watch) (value web-series))
-   (not (answer (question fantasy)))
-   =>
-   (assert (question (id fantasy) (section someone-else) (choice single)
-                     (after else-watch) (via web-series))))
-
-(defrule ask-more-interesting
-   (answer (question else-watch) (value weekly-show))
-   (not (answer (question more-interesting)))
-   =>
-   (assert (question (id more-interesting) (section someone-else) (choice single)
-                     (after else-watch) (via weekly-show))))
-
-(defrule ask-dominos
-   (answer (question else-watch) (value something-else))
-   (not (answer (question dominos)))
-   =>
-   (assert (question (id dominos) (section someone-else) (choice single)
-                     (after else-watch) (via something-else))))
-
-;; fantasy: Which fantasy is cooler?
-(defrule recommend-scarheadshow
-   (answer (question fantasy) (value harry-potter))
-   =>
-   (assert (recommendation (channel scarheadshow) (section someone-else))))
-
-(defrule recommend-watchtheguild
-   (answer (question fantasy) (value world-of-warcraft))
-   =>
-   (assert (recommendation (channel watchtheguild) (section someone-else))))
-
-;; more-interesting: Which do you find more interesting?
-(defrule recommend-whatthebuckshow
-   (answer (question more-interesting) (value celebrity-gossip))
-   =>
-   (assert (recommendation (channel whatthebuckshow) (section someone-else))))
-
-(defrule recommend-raywilliamjohnson
-   (answer (question more-interesting) (value viral-videos))
-   =>
-   (assert (recommendation (channel raywilliamjohnson) (section someone-else))))
-
-;; dominos: Dominos are awesome.
-(defrule recommend-flippycat
-   (answer (question dominos) (value agree))
-   =>
-   (assert (recommendation (channel flippycat) (section someone-else))))
-
-(defrule ask-destroy
-   (answer (question dominos) (value disagree))
-   (not (answer (question destroy)))
-   =>
-   (assert (question (id destroy) (section someone-else) (choice single)
-                     (after dominos) (via disagree))))
-
-;; destroy: Do you like seeing things get destroyed?
-(defrule ask-blender-or-microwave
-   (answer (question destroy) (value absolutely))
-   (not (answer (question blender-or-microwave)))
-   =>
-   (assert (question (id blender-or-microwave) (section someone-else) (choice single)
-                     (after destroy) (via absolutely))))
-
-(defrule ask-special-effects
-   (answer (question destroy) (value not-really))
-   (not (answer (question special-effects)))
-   =>
-   (assert (question (id special-effects) (section someone-else) (choice single)
-                     (after destroy) (via not-really))))
-
-;; blender-or-microwave: In the blender or microwave?
-(defrule recommend-blendtec
-   (answer (question blender-or-microwave) (value blender))
-   =>
-   (assert (recommendation (channel blendtec) (section someone-else))))
-
-(defrule recommend-jpizzle1122
-   (answer (question blender-or-microwave) (value microwave))
-   =>
-   (assert (recommendation (channel jpizzle1122) (section someone-else))))
-
-;; special-effects: How about special effects?
-(defrule ask-would-rather-be
-   (answer (question special-effects) (value bring-it-on))
-   (not (answer (question would-rather-be)))
-   =>
-   (assert (question (id would-rather-be) (section someone-else) (choice multiple)
-                     (after special-effects) (via bring-it-on))))
-
-(defrule ask-skit
-   (answer (question special-effects) (value no-thanks))
-   (not (answer (question skit)))
-   =>
-   (assert (question (id skit) (section someone-else) (choice single)
-                     (after special-effects) (via no-thanks))))
-
-;; would-rather-be: Would you rather they be... (pick all that apply)
-(defrule recommend-freddiew
-   (answer (question would-rather-be) (value explosive))
-   =>
-   (assert (recommendation (channel freddiew) (section someone-else))))
-
-(defrule recommend-kickthepj
-   (answer (question would-rather-be) (value art-based))
-   =>
-   (assert (recommendation (channel kickthepj) (section someone-else))))
-
-(defrule recommend-mysteryguitarman
-   (answer (question would-rather-be) (value music-based))
-   =>
-   (assert (recommendation (channel mysteryguitarman) (section someone-else))))
-
-;; skit: Do you want to watch a skit?
-(defrule ask-offended-skit
-   (answer (question skit) (value sure))
-   (not (answer (question offended-skit)))
-   =>
-   (assert (question (id offended-skit) (section someone-else) (choice single)
-                     (after skit) (via sure))))
-
-(defrule ask-play-game
-   (answer (question skit) (value no))
-   (not (answer (question play-game)))
-   =>
-   (assert (question (id play-game) (section someone-else) (choice single)
-                     (after skit) (via no))))
-
-;; offended-skit: Are you easily offended?
-(defrule ask-asian-or-white
-   (answer (question offended-skit) (value yes))
-   (not (answer (question asian-or-white)))
-   =>
-   (assert (question (id asian-or-white) (section someone-else) (choice single)
-                     (after offended-skit) (via yes))))
-
-(defrule recommend-shanedawsontv
-   (answer (question offended-skit) (value no))
-   =>
-   (assert (recommendation (channel shanedawsontv) (section someone-else))))
-
-;; asian-or-white: Would you rather watch Asian boys or white boys?
-(defrule recommend-nigahiga
-   (answer (question asian-or-white) (value asian))
-   =>
-   (assert (recommendation (channel nigahiga) (section someone-else))))
-
-(defrule recommend-smosh
-   (answer (question asian-or-white) (value white))
-   =>
-   (assert (recommendation (channel smosh) (section someone-else))))
-
-;; play-game: Want to play a game?
-(defrule recommend-truthorfail
-   (answer (question play-game) (value yes))
-   =>
-   (assert (recommendation (channel truthorfail) (section someone-else))))
-
-(defrule ask-statistics
-   (answer (question play-game) (value no))
-   (not (answer (question statistics)))
-   =>
-   (assert (question (id statistics) (section someone-else) (choice single)
-                     (after play-game) (via no))))
-
-;; statistics: Do you like statistics?
-(defrule recommend-thewillofdc
-   (answer (question statistics) (value yes))
-   =>
-   (assert (recommendation (channel thewillofdc) (section someone-else))))
-
-(defrule ask-public-pranks
-   (answer (question statistics) (value no))
-   (not (answer (question public-pranks)))
-   =>
-   (assert (question (id public-pranks) (section someone-else) (choice single)
-                     (after statistics) (via no))))
-
-;; public-pranks: How about public pranks?
-(defrule recommend-improveeverywhere
-   (answer (question public-pranks) (value yes))
-   =>
-   (assert (recommendation (channel improveeverywhere) (section someone-else))))
-
-(defrule ask-help-charity
-   (answer (question public-pranks) (value no))
-   (not (answer (question help-charity)))
-   =>
-   (assert (question (id help-charity) (section someone-else) (choice single)
-                     (after public-pranks) (via no))))
-
-;; help-charity: Want to help charity?
-(defrule recommend-unculturedproject
-   (answer (question help-charity) (value yes))
-   =>
-   (assert (recommendation (channel unculturedproject) (section someone-else))))
-
-(defrule recommend-fred
-   (answer (question help-charity) (value no))
-   =>
-   (assert (recommendation (channel fred) (section someone-else))))
 
 ;;; ---------------------------------------------------------------------
 ;;; GALAZ: MUSICIAN
